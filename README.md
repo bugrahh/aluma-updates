@@ -23,6 +23,28 @@
 
 Android paketi 64 bit ARM cihazlar içindir. Önceki paketlere ve her sürümün değişikliklerine [sürüm arşivinden](https://github.com/bugrahh/aluma-updates/releases) ulaşabilirsin.
 
+## Aluma 5.2.4 · Yapı 17
+
+**Sinematik Ambilight** için bir video açıp **Oynatıcı → Ayarlar → Sinematik Ambilight** yolunu izle. Mod seçmezsen Adaptive kullanılır.
+
+| Mod | Görüntü |
+| --- | --- |
+| Cinema | Karanlık odalar için loş ışık ve yavaş renk geçişleri |
+| Immersive | Görüntünün bulanık uzantısıyla dolan siyah bantlar |
+| Vivid | Doygun renkler ve hızlı geçişler |
+| Adaptive | Sahnenin parlaklığına ve renk değişimine uyum sağlayan ışık |
+
+Işık yoğunluğunu, yayılmayı, doygunluğu ve tepki hızını ayrı ayrı ayarlayabilirsin. **Yalnızca siyah bantlar** açıkken görüntü ekranı dolduruyorsa ışık görünmez.
+
+### Diğer yenilikler
+
+- **Aluma Vision** ile görüntü ayarlarını orijinal kareyle karşılaştır.
+- **Ses** seçeneklerinde beş bantlı ekolayzırı ve ses gecikmesini profiline göre ayarla.
+- **Kaynaklar** ekranında ilk sonuçları tarama sürerken gör. Kalite ve ses filtreleriyle istediğin yayını seç.
+- **Zaman çubuğunda** desteklenen yayınların kare önizlemelerine göz at.
+
+Torrent oynatmak için çalışan bir TorrServer gerekir. **Merkez → Hizmetler → TorrServer** bölümünde sunucu adresini girip **Sına ve bağla** seçeneğini kullan.
+
 ## Aluma ile neler yapabilirsin?
 
 - **Keşfet** bölümünde film, dizi ve animelere göz atabilir, **Ne izlesem?** ile ruh hâline veya ayırabildiğin süreye göre öneri alabilirsin.
@@ -34,7 +56,7 @@ Yayınların açılması, görüntü kalitesi ve dil seçenekleri kullandığın
 
 ## Güncellemeler
 
-Windows'ta güncelleme durumunu **Merkez → Güncellemeler** bölümünden izleyebilirsin. Android için bu sayfadaki APK bağlantısı en son yayımlanan sürümü açar.
+Windows'ta güncelleme durumunu **Merkez → Güncellemeler** bölümünden izleyebilirsin. Android sürümü de GitHub üzerinden güncellemeleri denetler. APK kurulumunu Android ekranında onaylaman gerekebilir.
 
 ## Proje
 
